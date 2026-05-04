@@ -65,11 +65,11 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-studio_1157-17120.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-studio_1157-17120.jpg?_wi=1",
           imageAlt: "Professional Portrait",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-digital-designer-working-tablet-computer_1303-32097.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-digital-designer-working-tablet-computer_1303-32097.jpg?_wi=1",
           imageAlt: "Abstract Design",
         },
         {
@@ -135,7 +135,7 @@ export default function LandingPage() {
           description: "Crafting intuitive digital experiences.",
           bentoComponent: "reveal-icon",
           icon: Smartphone,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-studio_1157-17120.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-studio_1157-17120.jpg?_wi=2",
           imageAlt: "Portrait of cheerful young businesswoman",
         },
         {
@@ -143,7 +143,7 @@ export default function LandingPage() {
           description: "Optimization and growth strategies.",
           bentoComponent: "reveal-icon",
           icon: LineChart,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-digital-designer-working-tablet-computer_1303-32097.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-digital-designer-working-tablet-computer_1303-32097.jpg?_wi=2",
           imageAlt: "Portrait of cheerful young businesswoman",
         },
       ]}
